@@ -1,0 +1,65 @@
+<!--{"title": "Video Production & Motion Graphics Portfolio | Pintar", "description": "Self-initiated video concepts by Pintar: commercials, short-form edits, documentaries, animation and motion graphics, all made with AI footage and human direction.", "nav": "work", "css": ["pages.css"], "js": ["portfolio.js"], "bodyClass": "page-work"}-->
+<section class="page-hero page-hero--dark on-dark bg-grid work-hero" aria-labelledby="page-title">
+    <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <ol><li><a href="{{base}}">Home</a></li><li><span aria-current="page">Work</span></li></ol>
+        </nav>
+        <div class="page-hero__topline label">
+            <span>Portfolio</span>
+            <span>06 self-initiated concepts</span>
+        </div>
+        <p class="page-hero__slogan display-heading">
+            <span class="mask"><span class="mask__inner" style="--i:0">Work</span></span><br>
+            <span class="mask"><span class="mask__inner text-peri" style="--i:1">that moves.</span></span>
+        </p>
+        <div class="page-hero__foot">
+            <div>
+                <h1 class="seo-heading" id="page-title">Video Production &amp; Motion Graphics Portfolio</h1>
+                <p class="body-copy work-hero__lead">Every piece here is a self-initiated concept, made to show how I approach a brief. None of it is client work, and no results are claimed. The footage is AI-generated, then directed, selected and edited by me.</p>
+            </div>
+            <ul class="meta-list" role="list">
+                <li>Labelled as concepts</li>
+                <li>Real previews on every card</li>
+                <li>Full write-up per project</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="section section--dark on-dark work-index" aria-labelledby="index-title">
+    <div class="container">
+        <h2 class="visually-hidden" id="index-title">All projects</h2>
+        <div class="filter-bar" data-filter-root>
+            <p class="label filter-bar__label" id="filter-label">Filter by category</p>
+            <ul class="filter-bar__list" role="list" aria-labelledby="filter-label">
+                <li><button class="filter-chip" type="button" data-filter="all" aria-pressed="true">All work <span class="filter-chip__count">6</span></button></li>
+                <li><button class="filter-chip" type="button" data-filter="short-form" aria-pressed="false">Short form <span class="filter-chip__count">4</span></button></li>
+                <li><button class="filter-chip" type="button" data-filter="long-form" aria-pressed="false">Long form <span class="filter-chip__count">2</span></button></li>
+                <li><button class="filter-chip" type="button" data-filter="commercials" aria-pressed="false">Commercials <span class="filter-chip__count">2</span></button></li>
+                <li><button class="filter-chip" type="button" data-filter="motion-graphics" aria-pressed="false">Motion graphics <span class="filter-chip__count">1</span></button></li>
+                <li><button class="filter-chip" type="button" data-filter="documentaries" aria-pressed="false">Documentaries <span class="filter-chip__count">1</span></button></li>
+                <li><button class="filter-chip" type="button" data-filter="animation" aria-pressed="false">Animation <span class="filter-chip__count">1</span></button></li>
+            </ul>
+            <p class="filter-bar__status label" role="status" aria-live="polite" data-filter-status>Showing 6 of 6 projects</p>
+        </div>
+
+        <ol class="work-grid work-grid--index" role="list" data-filter-grid>{{block:workGrid}}</ol>
+        <p class="work-index__empty" data-filter-empty hidden>No projects in this category yet.</p>
+    </div>
+</section>
+
+<section class="section section--white work-note" aria-labelledby="note-title">
+    <div class="container work-note__inner">
+        <p class="section-label"><span class="section-label__num">[→]</span>Your project here</p>
+        <div>
+            <h2 class="section-heading" id="note-title">The next one <span class="text-blue">could be yours.</span></h2>
+            <p class="lead">These concepts show the range: commercials, edits, documentaries, animation and motion graphics. Real client work will appear here as projects are completed and approved for sharing.</p>
+            <div class="page-hero__actions">
+                <a class="btn btn--primary" href="{{base}}contact/">Get a price for my video <span class="btn__arrow" aria-hidden="true">↗</span></a>
+                <a class="text-link" href="{{base}}services/">Explore services <span class="btn__arrow" aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{> cta}}

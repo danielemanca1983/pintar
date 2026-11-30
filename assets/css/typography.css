@@ -1,0 +1,61 @@
+/* ==========================================================================
+   Typography roles
+   ========================================================================== */
+
+
+.display-heading,
+.section-heading,
+.h-display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: -0.01em;
+}
+
+.display-heading { font-size: var(--fs-display); line-height: 0.88; }
+.section-heading { font-size: var(--fs-section); line-height: 0.9; }
+
+.h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: var(--fs-h3);
+    line-height: 0.95;
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.h4 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: var(--fs-h4);
+    line-height: 1.05;
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+}
+
+/* SEO heading: meaningful, visible, typographically quieter than slogans */
+.seo-heading {
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: clamp(1.15rem, 1.6vw, 1.5rem);
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+}
+
+.body-copy { font-size: var(--fs-body); line-height: 1.65; }
+.lead { font-size: var(--fs-lead); line-height: 1.55; }
+
+.technical-label,
+.label {
+    font-family: var(--font-mono);
+    font-size: var(--fs-label);
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.text-blue { color: var(--color-primary); }
+.text-peri { color: var(--color-periwinkle); }
+.text-muted { color: var(--color-text-secondary); }
+

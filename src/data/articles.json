@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "video-production-cost-london",
+    "title": "How Much Does Video Production Cost in London?",
+    "titlePlain": "How Much Does Video Production Cost in London?",
+    "category": "Video Marketing",
+    "excerpt": "Why video quotes vary so much, what actually drives the price, and what my starting prices cover.",
+    "image": "blog-cost",
+    "imageAlt": "AI concept image of a cinema camera, a notebook and a calculator on a dark desk",
+    "date": "2026-11-30",
+    "related": ["ai-video-production-vs-traditional", "ai-video-commercials-small-businesses"],
+    "service": { "href": "pricing/", "label": "See Pintar pricing" }
+  },
+  {
+    "slug": "ai-video-production-vs-traditional",
+    "title": "AI Video Production vs Traditional Video Production",
+    "titlePlain": "AI Video Production vs Traditional Video Production",
+    "category": "Creative Technology",
+    "excerpt": "How the two workflows differ, where each one is strongest, and the limitations of AI that nobody should gloss over.",
+    "image": "blog-ai-vs-traditional",
+    "imageAlt": "AI concept image of a cinema camera on a tripod beside a monitor showing a generated mountain landscape",
+    "date": "2026-11-30",
+    "related": ["ai-video-commercials-small-businesses", "video-production-cost-london"],
+    "service": { "href": "services/ai-video-commercials/", "label": "AI Video Commercials" }
+  },
+  {
+    "slug": "ai-video-commercials-small-businesses",
+    "title": "How Small Businesses Can Use AI Video Commercials",
+    "titlePlain": "How Small Businesses Can Use AI Video Commercials",
+    "category": "AI Video Production",
+    "excerpt": "Practical uses, what to put in a brief, and the production details that decide whether an AI commercial looks credible.",
+    "image": "blog-commercials-smb",
+    "imageAlt": "AI concept image of a shop owner filming a ceramic product with a smartphone on a gimbal",
+    "date": "2026-11-30",
+    "related": ["ai-video-production-vs-traditional", "reels-tiktok-youtube-shorts"],
+    "service": { "href": "services/ai-video-commercials/", "label": "AI Video Commercials" }
+  },
+  {
+    "slug": "reels-tiktok-youtube-shorts",
+    "title": "Instagram Reels, TikTok and YouTube Shorts: Choosing the Right Format",
+    "titlePlain": "Instagram Reels, TikTok and YouTube Shorts: Choosing the Right Format",
+    "category": "Social Media Video",
+    "excerpt": "Three vertical formats that look the same but behave differently, and how to edit for each one.",
+    "image": "blog-short-formats",
+    "imageAlt": "AI concept image of three smartphones standing upright showing vertical blue video frames",
+    "date": "2026-11-30",
+    "related": ["repurpose-long-form-video", "ai-video-commercials-small-businesses"],
+    "service": { "href": "services/ai-video-editing/", "label": "AI Video Editing" }
+  },
+  {
+    "slug": "motion-graphics-saas-products",
+    "title": "How Motion Graphics Help SaaS Companies Explain Their Products",
+    "titlePlain": "How Motion Graphics Help SaaS Companies Explain Their Products",
+    "category": "Motion Graphics",
+    "excerpt": "Animated interfaces, feature launches and explainers: how motion makes software easier to understand.",
+    "image": "blog-saas",
+    "imageAlt": "AI concept image of a monitor showing an animated interface prototype with floating blue panels",
+    "date": "2026-11-30",
+    "related": ["ai-video-production-vs-traditional", "repurpose-long-form-video"],
+    "service": { "href": "services/ai-motion-graphics/", "label": "AI Motion Graphics" }
+  },
+  {
+    "slug": "repurpose-long-form-video",
+    "title": "How to Turn One Long Video Into Multiple Social Media Videos",
+    "titlePlain": "How to Turn One Long Video Into Multiple Social Media Videos",
+    "category": "Video Editing",
+    "excerpt": "Finding segments, reframing for vertical, writing hooks, adding captions and building platform variants from one recording.",
+    "image": "blog-repurpose",
+    "imageAlt": "AI concept image of an editing timeline cut into short clips beside a phone in a vertical stand",
+    "date": "2026-11-30",
+    "related": ["reels-tiktok-youtube-shorts", "motion-graphics-saas-products"],
+    "service": { "href": "services/ai-video-editing/", "label": "AI Video Editing" }
+  }
+]

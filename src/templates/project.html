@@ -1,0 +1,136 @@
+<section class="page-hero page-hero--dark on-dark bg-grid project-hero" data-ratio="{{heroRatio}}" aria-labelledby="page-title">
+    <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <ol>
+                <li><a href="{{base}}">Home</a></li>
+                <li><a href="{{base}}work/">Work</a></li>
+                <li><span aria-current="page">{{titlePlain}}</span></li>
+            </ol>
+        </nav>
+
+        <div class="project-hero__grid">
+            <div class="project-hero__text">
+                <p class="section-label"><span class="section-label__num">[{{number}}]</span>{{category}}</p>
+                <h1 class="display-heading project-hero__title" id="page-title">
+                    <span class="mask"><span class="mask__inner" style="--i:0">{{title}}</span></span>
+                </h1>
+                <p class="lead project-hero__summary">{{summary}}</p>
+                <dl class="fact-list">
+                    <div><dt>Designation</dt><dd><span class="placeholder-tag">{{designation}}</span></dd></div>
+                    <div><dt>Category</dt><dd>{{filtersLabel}}</dd></div>
+                    <div><dt>Aspect ratios</dt><dd>{{ratiosText}}</dd></div>
+                    <div><dt>Length</dt><dd>{{duration}}</dd></div>
+                    <div><dt>Service</dt><dd><a class="text-link" href="{{base}}{{serviceHref}}">{{serviceLabel}} <span class="btn__arrow" aria-hidden="true">↗</span></a></dd></div>
+                </dl>
+            </div>
+
+            <div class="project-hero__media">
+                <div class="media media--marks project-hero__frame" style="aspect-ratio:{{heroRatio}}" id="vid-project" data-video>
+                    <img src="{{base}}assets/videos/{{video}}.webp" alt="{{posterAlt}}" width="{{w}}" height="{{h}}">
+                    <video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"><source data-src="{{base}}assets/videos/{{video}}.webm" type="video/webm"><source data-src="{{base}}assets/videos/{{video}}.mp4" type="video/mp4"></video>
+                    <div class="media__overlay">
+                        <div class="media__overlay-row"><span>[{{number}}] {{titlePlain}}</span><span class="placeholder-tag">AI concept</span></div>
+                        <div class="media__overlay-row"><span></span><span>{{duration}}</span></div>
+                    </div>
+                    <button class="video-toggle" type="button" data-video-toggle="vid-project" aria-label="Pause video"><span class="video-toggle__icon" aria-hidden="true"></span><span data-video-toggle-label>Pause</span></button>
+                </div>
+                <button class="btn btn--ghost-light project-hero__play" type="button" aria-haspopup="dialog"
+                    data-video-modal="{{base}}assets/videos/{{video}}.mp4"
+                    data-video-poster="{{base}}assets/videos/{{video}}.webp"
+                    data-video-title="{{titlePlain}}: concept preview">
+                    <span aria-hidden="true">▶</span> Watch with controls
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section--white project-brief" aria-labelledby="overview-title">
+    <div class="container project-brief__inner">
+        <div class="project-brief__intro">
+            <p class="section-label"><span class="section-label__num">[01]</span>Overview</p>
+            <h2 class="section-heading" id="overview-title">The <span class="text-blue">idea.</span></h2>
+        </div>
+        <div class="project-brief__body">
+            <p class="lead">{{overview}}</p>
+            <div class="notice">
+                <p class="label">About this project</p>
+                <p>This is a self-initiated concept, not client work. The footage was generated with AI tools and directed, selected and edited by me. It shows how I would approach a brief like this, not results achieved for a client.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section--off project-thinking" aria-labelledby="thinking-title">
+    <div class="container">
+        <h2 class="visually-hidden" id="thinking-title">Objective, approach and visual direction</h2>
+        <ol class="thinking-cols" role="list">
+            <li class="thinking-col">
+                <p class="thinking-col__num label">[02] Creative objective</p>
+                <h3 class="h3">What it had to do</h3>
+                <p>{{objective}}</p>
+            </li>
+            <li class="thinking-col">
+                <p class="thinking-col__num label">[03] Approach</p>
+                <h3 class="h3">How I made it</h3>
+                <p>{{approach}}</p>
+            </li>
+            <li class="thinking-col">
+                <p class="thinking-col__num label">[04] Visual direction</p>
+                <h3 class="h3">How it looks</h3>
+                <p>{{visual}}</p>
+            </li>
+        </ol>
+    </div>
+</section>
+
+{{beforeAfterBlock}}
+
+<section class="section section--white project-stills" aria-labelledby="stills-title">
+    <div class="container">
+        <header class="section-head">
+            <div class="section-head__row">
+                <p class="section-label"><span class="section-label__num">[05]</span>Supporting stills</p>
+                <p class="section-head__meta label">AI concept frames</p>
+            </div>
+            <h2 class="section-heading" id="stills-title">Frames from <span class="text-blue">the world.</span></h2>
+        </header>
+        <div class="project-stills__grid">{{stillsBlock}}</div>
+    </div>
+</section>
+
+<section class="section section--white project-deliverables" aria-labelledby="deliverables-title">
+    <div class="container project-deliverables__inner">
+        <div>
+            <p class="section-label"><span class="section-label__num">[06]</span>Deliverables</p>
+            <h2 class="section-heading" id="deliverables-title">What a project like this <span class="text-blue">delivers.</span></h2>
+        </div>
+        <div class="project-deliverables__lists">
+            <div>
+                <h3 class="label list-title">Planned outputs</h3>
+                <ul class="tick-list" role="list">{{deliverablesList}}</ul>
+            </div>
+            <div>
+                <h3 class="label list-title">Aspect ratios</h3>
+                <ul class="tick-list tick-list--ratios" role="list">{{ratiosList}}</ul>
+            </div>
+            <a class="btn btn--primary" href="{{base}}contact/?service={{serviceKey}}">Get a price for my video <span class="btn__arrow" aria-hidden="true">↗</span></a>
+        </div>
+    </div>
+</section>
+
+<section class="section section--dark on-dark project-related" aria-labelledby="related-title">
+    <div class="container">
+        <header class="section-head">
+            <div class="section-head__row">
+                <p class="section-label"><span class="section-label__num">[07]</span>Related work</p>
+                <a class="text-link" href="{{base}}work/">All work <span class="btn__arrow" aria-hidden="true">↗</span></a>
+            </div>
+            <h2 class="section-heading" id="related-title">Keep <span class="text-peri">watching.</span></h2>
+        </header>
+        <ol class="work-grid work-grid--related" role="list">{{relatedCards}}</ol>
+        <nav class="project-nav" aria-label="More projects">{{prevNext}}</nav>
+    </div>
+</section>
+
+{{> cta}}

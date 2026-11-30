@@ -1,0 +1,55 @@
+<!--{"title": "AI Video Production, Editing & Creative Insights | Pintar Blog", "description": "Practical articles on AI video production, video editing, motion graphics, social media video and video marketing from Pintar in Leyton.", "nav": "blog", "css": ["pages.css"], "js": ["blog.js"], "bodyClass": "page-blog"}-->
+<section class="page-hero page-hero--white blog-hero" aria-labelledby="page-title">
+    <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <ol><li><a href="{{base}}">Home</a></li><li><span aria-current="page">Blog</span></li></ol>
+        </nav>
+        <div class="page-hero__topline label">
+            <span>Insights</span>
+            <span class="text-muted">06 articles / 06 topics</span>
+        </div>
+        <p class="page-hero__slogan display-heading">
+            <span class="mask"><span class="mask__inner" style="--i:0">Behind</span></span><br>
+            <span class="mask"><span class="mask__inner text-blue" style="--i:1">the frame.</span></span>
+        </p>
+        <div class="page-hero__foot">
+            <div>
+                <h1 class="seo-heading" id="page-title">AI Video Production, Editing &amp; Creative Insights</h1>
+                <p class="body-copy text-muted">Practical guides from real production work: what video costs, when AI is the right tool, and how to edit for each platform.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section--white blog-index" aria-labelledby="index-title">
+    <div class="container">
+        <h2 class="visually-hidden" id="index-title">Articles</h2>
+        <div class="blog-tools" data-blog-root>
+            <div class="search-field">
+                <label class="label" for="blog-search">Search articles</label>
+                <input id="blog-search" type="search" placeholder="Try: captions, pricing, SaaS" autocomplete="off" data-blog-search>
+            </div>
+            <div class="filter-bar filter-bar--light">
+                <p class="label filter-bar__label" id="blog-filter-label">Category</p>
+                <ul class="filter-bar__list" role="list" aria-labelledby="blog-filter-label">
+                    <li><button class="filter-chip" type="button" data-filter="all" aria-pressed="true">All <span class="filter-chip__count">6</span></button></li>
+                    {{block:blogCategories}}
+                </ul>
+            </div>
+            <p class="filter-bar__status label" role="status" aria-live="polite" data-blog-status>Showing 6 of 6 articles</p>
+        </div>
+
+        <div class="blog-grid blog-grid--index" data-blog-grid>{{block:blogGrid}}</div>
+        <div class="blog-empty" data-blog-empty hidden>
+            <p class="h3">No articles match.</p>
+            <p class="body-copy text-muted">Try a different word, or <button class="text-link" type="button" data-blog-reset>clear the search and filters</button>.</p>
+        </div>
+
+        <nav class="pagination" aria-label="Blog pages" data-pagination>
+            <p class="label">Page 1 of 1</p>
+            <ul role="list"><li><span aria-current="page">1</span></li></ul>
+        </nav>
+    </div>
+</section>
+
+{{> cta}}

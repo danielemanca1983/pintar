@@ -1,0 +1,200 @@
+<!--{"title": "Contact Your AI Video Production Studio in Leyton | Pintar", "description": "Tell Pintar about your video project: editing, AI commercials or motion graphics. Based in Leyton, working with clients across the UK and beyond.", "nav": "contact", "css": ["pages.css"], "js": ["forms.js"], "bodyClass": "page-contact"}-->
+<section class="page-hero page-hero--white contact-hero" aria-labelledby="page-title">
+    <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <ol><li><a href="{{base}}">Home</a></li><li><span aria-current="page">Contact</span></li></ol>
+        </nav>
+        <p class="page-hero__slogan display-heading contact-hero__slogan">
+            <span class="mask"><span class="mask__inner" style="--i:0">Have an idea?</span></span><br>
+            <span class="mask"><span class="mask__inner text-blue" style="--i:1">Let's make it move.</span></span>
+        </p>
+    </div>
+</section>
+
+<section class="section section--white contact-body" aria-labelledby="page-title">
+    <div class="container contact-body__inner">
+        <aside class="contact-info">
+            <h1 class="seo-heading" id="page-title">Contact Your AI Video Production Studio in Leyton</h1>
+            <p class="lead">Tell me what you want to create, who it's for and when you need it. I'll reply with an approach and a clear price.</p>
+            <a class="btn btn--primary contact-jump" href="#enquiry-form">Go to the form <span aria-hidden="true">↓</span></a>
+
+            <dl class="contact-facts">
+                <div><dt class="label">Location</dt><dd>Leyton. Working remotely with clients across the UK and internationally.</dd></div>
+                <div><dt class="label">Email</dt><dd><span class="site-footer__placeholder contact-placeholder">[Email address TBC]</span></dd></div>
+                <div><dt class="label">Phone</dt><dd><span class="site-footer__placeholder contact-placeholder">[Phone TBC]</span></dd></div>
+                <div><dt class="label">Social</dt><dd><span class="site-footer__placeholder contact-placeholder">[Instagram / TikTok / YouTube / LinkedIn TBC]</span></dd></div>
+            </dl>
+
+            <div class="booking" id="discovery-call">
+                <p class="label text-blue">Discovery call</p>
+                <h2 class="h3">Prefer to talk it through?</h2>
+                <p class="body-copy text-muted">A short call to discuss your idea, timeline and budget. The booking calendar is not connected yet.</p>
+                <p class="booking__pending label">[Booking link TBC]</p>
+                <p class="body-copy text-muted">Until it is live, mention in the form that you would like a call and I will suggest times.</p>
+            </div>
+
+            <ul class="contact-prices" role="list" aria-label="Starting prices">
+                <li><span class="label">Short form</span><strong>From £50</strong><span>Up to 30s / from 24h</span></li>
+                <li><span class="label">Long form</span><strong>From £100</strong><span>From 48h</span></li>
+                <li><span class="label">Motion graphics</span><strong>From £200</strong><span>Up to 60s / from 48h</span></li>
+            </ul>
+            <a class="text-link" href="{{base}}pricing/#estimate">Estimate your project first <span class="btn__arrow" aria-hidden="true">↗</span></a>
+        </aside>
+
+        <div class="contact-form-wrap" id="enquiry-form">
+            <div class="notice notice--warning" role="note">
+                <p class="label">Prototype notice</p>
+                <p>This is a static prototype. The form checks your details but has no live submission endpoint yet, so nothing is sent when you press the button.</p>
+            </div>
+
+            <div class="estimate-summary" data-estimate-summary hidden>
+                <p class="label text-blue">From the pricing calculator</p>
+                <p data-estimate-text></p>
+            </div>
+
+            <form class="contact-form" data-contact-form novalidate aria-describedby="form-required-note">
+                <p class="field-hint" id="form-required-note">Fields marked <span aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+                <div class="form-errors" role="alert" data-form-errors hidden>
+                    <p class="label">Please check the following</p>
+                    <ul></ul>
+                </div>
+
+                <fieldset class="form-section">
+                    <legend class="form-section__title label">01 / About you</legend>
+                    <div class="form-grid">
+                        <div class="field">
+                            <label for="f-name">Name <span class="req" aria-hidden="true">*</span></label>
+                            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+                            <p class="field-error" id="f-name-err" data-error-for="name"></p>
+                        </div>
+                        <div class="field">
+                            <label for="f-email">Email <span class="req" aria-hidden="true">*</span></label>
+                            <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err">
+                            <p class="field-error" id="f-email-err" data-error-for="email"></p>
+                        </div>
+                        <div class="field">
+                            <label for="f-company">Company or brand</label>
+                            <input id="f-company" name="company" type="text" autocomplete="organization">
+                        </div>
+                        <div class="field">
+                            <label for="f-website">Website or social URL</label>
+                            <input id="f-website" name="website" type="url" inputmode="url" placeholder="https://" aria-describedby="f-website-err">
+                            <p class="field-error" id="f-website-err" data-error-for="website"></p>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-section">
+                    <legend class="form-section__title label">02 / The project</legend>
+                    <div class="form-grid">
+                        <div class="field field--full">
+                            <label for="f-service">Service <span class="req" aria-hidden="true">*</span></label>
+                            <select id="f-service" name="service" required aria-describedby="f-service-err">
+                                <option value="">Choose a service</option>
+                                <option value="short-form">AI video editing: short form</option>
+                                <option value="long-form">AI video editing: long form</option>
+                                <option value="commercial">AI video commercial</option>
+                                <option value="motion-graphics">AI motion graphics</option>
+                                <option value="not-sure">Not sure yet</option>
+                            </select>
+                            <p class="field-error" id="f-service-err" data-error-for="service"></p>
+                        </div>
+                        <div class="field">
+                            <label for="f-count">Number of videos</label>
+                            <input id="f-count" name="count" type="number" inputmode="numeric" min="1" max="50" aria-describedby="f-count-err">
+                            <p class="field-error" id="f-count-err" data-error-for="count"></p>
+                        </div>
+                        <div class="field">
+                            <label for="f-duration">Duration per video</label>
+                            <select id="f-duration" name="duration">
+                                <option value="">Choose a duration</option>
+                                <option value="up-to-15s">Up to 15 seconds</option>
+                                <option value="up-to-30s">Up to 30 seconds</option>
+                                <option value="up-to-60s">Up to 60 seconds</option>
+                                <option value="1-5min">1 to 5 minutes</option>
+                                <option value="5-15min">5 to 15 minutes</option>
+                                <option value="15min-plus">Over 15 minutes</option>
+                                <option value="not-sure">Not sure</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="f-platform">Main platform</label>
+                            <select id="f-platform" name="platform">
+                                <option value="">Choose a platform</option>
+                                <option value="instagram">Instagram</option>
+                                <option value="tiktok">TikTok</option>
+                                <option value="youtube">YouTube</option>
+                                <option value="youtube-shorts">YouTube Shorts</option>
+                                <option value="linkedin">LinkedIn</option>
+                                <option value="website">Website</option>
+                                <option value="ads">Paid social ads</option>
+                                <option value="multiple">Several platforms</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="f-budget">Budget</label>
+                            <select id="f-budget" name="budget">
+                                <option value="">Choose a range</option>
+                                <option value="under-100">Under £100</option>
+                                <option value="100-250">£100 to £250</option>
+                                <option value="250-500">£250 to £500</option>
+                                <option value="500-1000">£500 to £1,000</option>
+                                <option value="1000-plus">£1,000+</option>
+                                <option value="not-sure">Not sure</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="f-date">Preferred delivery date</label>
+                            <input id="f-date" name="date" type="date" aria-describedby="f-date-err">
+                            <p class="field-error" id="f-date-err" data-error-for="date"></p>
+                        </div>
+                        <fieldset class="field field--full field--choices">
+                            <legend>Do you have footage or assets?</legend>
+                            <div class="choice-grid choice-grid--three choice-grid--light">
+                                <label class="choice"><input type="radio" name="footage" value="existing"><span>Yes, I have footage</span></label>
+                                <label class="choice"><input type="radio" name="footage" value="some"><span>Some assets only</span></label>
+                                <label class="choice"><input type="radio" name="footage" value="scratch"><span>Start from scratch</span></label>
+                            </div>
+                        </fieldset>
+                        <div class="field field--full">
+                            <label for="f-description">Project description <span class="req" aria-hidden="true">*</span></label>
+                            <textarea id="f-description" name="description" rows="6" required minlength="20" maxlength="3000" aria-describedby="f-description-hint f-description-err"></textarea>
+                            <p class="field-hint" id="f-description-hint">What should the video achieve, who is it for, and what do you like? At least 20 characters.</p>
+                            <p class="field-error" id="f-description-err" data-error-for="description"></p>
+                        </div>
+                        <div class="field field--full">
+                            <label for="f-assets">Asset or reference link</label>
+                            <input id="f-assets" name="assets" type="url" inputmode="url" placeholder="https://" aria-describedby="f-assets-hint f-assets-err">
+                            <p class="field-hint" id="f-assets-hint">A shared folder, a reference video or a mood board.</p>
+                            <p class="field-error" id="f-assets-err" data-error-for="assets"></p>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <div class="field field--consent">
+                    <label class="consent">
+                        <input type="checkbox" name="privacy" required aria-describedby="f-privacy-err">
+                        <span>I have read the <a href="{{base}}privacy-policy/">privacy policy</a> and agree to Pintar using these details to reply to my enquiry. <span class="req" aria-hidden="true">*</span></span>
+                    </label>
+                    <p class="field-error" id="f-privacy-err" data-error-for="privacy"></p>
+                </div>
+
+                <input type="hidden" name="estimate" data-estimate-field>
+
+                <button class="btn btn--primary btn--lg" type="submit">Get a price for my video <span class="btn__arrow" aria-hidden="true">↗</span></button>
+            </form>
+
+            <div class="form-result" data-form-result hidden tabindex="-1">
+                <p class="label text-blue">Details checked</p>
+                <h2 class="h3">Your enquiry is ready, but it has not been sent.</h2>
+                <p>This prototype has no submission endpoint, so no message has been delivered. When the site goes live, this form will send your enquiry directly. For now, here is a summary you can copy:</p>
+                <pre class="form-result__summary" data-form-summary></pre>
+                <div class="page-hero__actions">
+                    <button class="btn btn--primary" type="button" data-copy-summary>Copy summary</button>
+                    <button class="text-link" type="button" data-edit-form>Edit my details</button>
+                </div>
+                <p class="field-hint" role="status" data-copy-status></p>
+            </div>
+        </div>
+    </div>
+</section>

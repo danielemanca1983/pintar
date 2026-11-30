@@ -1,0 +1,24 @@
+<!--{"title": "Page Not Found | Pintar", "description": "This page could not be found. Head back to Pintar's homepage, services, work or contact page.", "nav": "", "css": ["pages.css"], "bodyClass": "page-404", "absolute": true}-->
+<section class="page-hero page-hero--white bg-grid notfound" aria-labelledby="page-title">
+    <div class="container notfound__inner">
+        <div class="notfound__meta label">
+            <span>Error 404</span>
+            <span class="text-muted">TC --:--:--:-- / Frame not found</span>
+        </div>
+        <h1 class="notfound__title display-heading" id="page-title">
+            <span class="mask"><span class="mask__inner" style="--i:0">This frame</span></span><br>
+            <span class="mask"><span class="mask__inner text-blue" style="--i:1">is missing.</span></span>
+        </h1>
+        <div class="notfound__frame" aria-hidden="true">
+            <svg viewBox="0 0 320 180"><rect x="1" y="1" width="318" height="178" fill="none" stroke="currentColor" stroke-dasharray="4 6" vector-effect="non-scaling-stroke"/><line x1="0" y1="0" x2="320" y2="180" stroke="currentColor" vector-effect="non-scaling-stroke"/><line x1="320" y1="0" x2="0" y2="180" stroke="currentColor" vector-effect="non-scaling-stroke"/></svg>
+            <span class="label">16:9 / offline</span>
+        </div>
+        <p class="lead text-muted notfound__lead">The page you were looking for has been moved, renamed or never made the final cut. These will get you back on track:</p>
+        <ul class="notfound__links" role="list">
+            <li><a href="{{base}}"><span class="label">01</span> Home</a></li>
+            <li><a href="{{base}}services/"><span class="label">02</span> Services</a></li>
+            <li><a href="{{base}}work/"><span class="label">03</span> Work</a></li>
+            <li><a href="{{base}}contact/"><span class="label">04</span> Contact</a></li>
+        </ul>
+    </div>
+</section>

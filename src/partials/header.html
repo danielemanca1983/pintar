@@ -1,0 +1,67 @@
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" data-header>
+    <div class="container site-header__inner">
+        <a class="brand" href="{{base}}" aria-label="Pintar home">
+            <img src="{{base}}assets/images/pintar-logo-black-cropped.webp" alt="Pintar" width="115" height="24">
+        </a>
+
+
+        <div class="site-header__actions">
+            <nav class="primary-nav" aria-label="Primary">
+                <ul class="primary-nav__list">
+                    <li><a class="primary-nav__link" href="{{base}}"{{nav:home}}>Home</a></li>
+                    <li><a class="primary-nav__link" href="{{base}}about/"{{nav:about}}>About</a></li>
+                    <li class="has-dropdown">
+                        <button class="primary-nav__link" type="button" aria-expanded="false" aria-controls="services-menu" data-dropdown-toggle{{nav:services}}>
+                            Services
+                            <svg class="primary-nav__chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+                        </button>
+                        <ul class="dropdown" id="services-menu" data-dropdown>
+                            <li><a href="{{base}}services/"><span>00</span>All Services</a></li>
+                            <li><a href="{{base}}services/ai-video-editing/"><span>01</span>AI Video Editing</a></li>
+                            <li><a href="{{base}}services/ai-video-commercials/"><span>02</span>AI Video Commercials</a></li>
+                            <li><a href="{{base}}services/ai-motion-graphics/"><span>03</span>AI Motion Graphics</a></li>
+                        </ul>
+                    </li>
+                    <li><a class="primary-nav__link" href="{{base}}work/"{{nav:work}}>Work</a></li>
+                    <li><a class="primary-nav__link" href="{{base}}pricing/"{{nav:pricing}}>Pricing</a></li>
+                    <li><a class="primary-nav__link" href="{{base}}blog/"{{nav:blog}}>Blog</a></li>
+                    <li><a class="primary-nav__link" href="{{base}}contact/"{{nav:contact}}>Contact</a></li>
+                </ul>
+            </nav>
+
+            <a class="btn btn--primary btn--sm site-header__cta" href="{{base}}contact/">Get a price <span class="btn__arrow" aria-hidden="true">↗</span></a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+                <span data-menu-label>Menu</span>
+                <span class="menu-toggle__bars" aria-hidden="true"></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" hidden data-mobile-menu>
+    <nav aria-label="Mobile">
+        <ul class="mobile-menu__list">
+            <li><a class="mobile-menu__link" href="{{base}}"{{nav:home}}>Home <span>01</span></a></li>
+            <li><a class="mobile-menu__link" href="{{base}}about/"{{nav:about}}>About <span>02</span></a></li>
+            <li>
+                <a class="mobile-menu__link" href="{{base}}services/"{{nav:services}}>Services <span>03</span></a>
+                <ul class="mobile-menu__sub">
+                    <li><a href="{{base}}services/ai-video-editing/">AI Video Editing</a></li>
+                    <li><a href="{{base}}services/ai-video-commercials/">AI Video Commercials</a></li>
+                    <li><a href="{{base}}services/ai-motion-graphics/">AI Motion Graphics</a></li>
+                </ul>
+            </li>
+            <li><a class="mobile-menu__link" href="{{base}}work/"{{nav:work}}>Work <span>04</span></a></li>
+            <li><a class="mobile-menu__link" href="{{base}}pricing/"{{nav:pricing}}>Pricing <span>05</span></a></li>
+            <li><a class="mobile-menu__link" href="{{base}}blog/"{{nav:blog}}>Blog <span>06</span></a></li>
+            <li><a class="mobile-menu__link" href="{{base}}contact/"{{nav:contact}}>Contact <span>07</span></a></li>
+        </ul>
+    </nav>
+    <div class="mobile-menu__foot">
+        <a class="btn btn--primary" href="{{base}}contact/">Get a price for my video <span class="btn__arrow" aria-hidden="true">↗</span></a>
+        <p class="label text-muted">Based in Leyton</p>
+    </div>
+</div>

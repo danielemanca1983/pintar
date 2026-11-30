@@ -1,0 +1,39 @@
+<!--{"title": "AI Video Production & Editing FAQs | Pintar", "description": "Answers about AI video production, video editing, AI commercials, motion graphics, prices, turnaround and revisions from Pintar in Leyton.", "nav": "", "css": ["pages.css"], "bodyClass": "page-faqs"}-->
+<section class="page-hero page-hero--white faqs-hero" aria-labelledby="page-title">
+    <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <ol><li><a href="{{base}}">Home</a></li><li><span aria-current="page">FAQs</span></li></ol>
+        </nav>
+        <div class="page-hero__topline label">
+            <span>Questions</span>
+            <span class="text-muted">25 answers / 5 topics</span>
+        </div>
+        <p class="page-hero__slogan display-heading">
+            <span class="mask"><span class="mask__inner" style="--i:0">Before the</span></span><br>
+            <span class="mask"><span class="mask__inner text-blue" style="--i:1">first frame.</span></span>
+        </p>
+        <div class="page-hero__foot">
+            <div>
+                <h1 class="seo-heading" id="page-title">AI Video Production &amp; Editing FAQs</h1>
+                <p class="body-copy text-muted">Straight answers about how I work, what things cost and how long they take. If your question is not here, ask me directly.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section--off faqs-body" aria-label="Frequently asked questions">
+    <div class="container faqs-body__inner">
+        <nav class="faq-nav" aria-labelledby="faq-nav-title">
+            <div class="faq-nav__inner">
+                <p class="label" id="faq-nav-title">Topics</p>
+                <ul role="list">{{block:faqNav}}</ul>
+                <a class="btn btn--primary btn--sm" href="{{base}}contact/">Ask a question <span class="btn__arrow" aria-hidden="true">↗</span></a>
+            </div>
+        </nav>
+        <div class="faqs-body__groups">
+            {{block:faqAll}}
+        </div>
+    </div>
+</section>
+
+{{> cta}}

@@ -1,0 +1,191 @@
+{
+  "style": "cinematic editorial film still, deep midnight navy and electric ultramarine colour grade with crisp white highlights, subtle 35mm film grain, shallow depth of field, premium commercial look, no text, no letters, no logos, no watermark",
+  "negative": "text, letters, words, logo, watermark, subtitles, distorted hands, extra fingers, cartoon, neon pink, purple gradient, robot, glowing brain",
+  "shots": [
+    {
+      "id": "hero-showreel",
+      "aspect": "16:9",
+      "image": "Long exposure night city boulevard seen from street level, streaks of white and red car light trails converging to a vanishing point in the centre, dark buildings with a few lit windows, wet asphalt reflections, wide composition with the action in the horizontal middle band",
+      "motion": "Slow steady forward dolly along the boulevard, light trails stream past continuously, gentle reflections shimmer on the wet road, seamless calm motion"
+    },
+    {
+      "id": "flowpilot",
+      "aspect": "16:9",
+      "image": "Close-up of a large thin monitor in a dark modern office showing an abstract dark blue analytics dashboard made of glowing bar charts and line graphs, soft cobalt light spilling onto a minimal desk",
+      "motion": "Slow push-in towards the screen, chart bars rise and the line graph animates smoothly, subtle light flicker"
+    },
+    {
+      "id": "brono-doud",
+      "aspect": "3:4",
+      "image": "Minimal unbranded clear glass perfume bottle with a plain black cap and no label at all, smooth blank glass surfaces, standing on a black stone plinth, cobalt blue rim light from behind, thin mist curling around the base, pure black background, luxury product photography",
+      "motion": "Slow orbiting camera around the bottle, mist drifts and curls, light glints travel across the glass"
+    },
+    {
+      "id": "motion-ribbons",
+      "aspect": "3:4",
+      "image": "Full-bleed abstract motion design frame, the entire image is a flat electric ultramarine blue background reaching every edge, bold white folded paper ribbons and one sharp black triangle floating across it, graphic and minimal, no border, no frame, no card",
+      "motion": "Ribbons unfold and twist rhythmically, shapes slide and rotate in snappy graphic motion, camera locked off"
+    },
+    {
+      "id": "marshland-dawn",
+      "aspect": "16:9",
+      "image": "Misty river marshland at dawn, reeds and still water, a lone figure in a dark coat walking on a path in the distance, pale sun rising behind fog, cold blue tones",
+      "motion": "Slow lateral tracking shot, fog drifts across the water, the figure walks slowly, reeds sway gently"
+    },
+    {
+      "id": "social-cut",
+      "aspect": "16:9",
+      "image": "Two people sitting across a table in a dark podcast studio talking into broadcast microphones on arms, blue practical lights behind them, warm skin tones, candid conversation",
+      "motion": "Subtle handheld camera drift, both speakers gesture naturally while talking, one laughs, lights stay steady"
+    },
+    {
+      "id": "service-editing",
+      "aspect": "16:9",
+      "image": "Video editor's desk in a dark room at night, two monitors showing a colourful editing timeline and a video frame, hands on a keyboard and a jog wheel, blue screen glow on the desk",
+      "motion": "Slow push-in over the editor's shoulder, timeline playhead moves across the screen, hands scrub the jog wheel"
+    },
+    {
+      "id": "service-commercial",
+      "aspect": "16:9",
+      "image": "Premium matte black wireless headphones resting on a white cylindrical plinth in a dark studio, single cobalt spotlight, soft reflections, high-end product commercial",
+      "motion": "Slow cinematic orbit around the headphones on the plinth, spotlight sweeps softly across the surface"
+    },
+    {
+      "id": "service-motion",
+      "aspect": "16:9",
+      "image": "Abstract 3D render of glossy white and cobalt blue spheres, rings and rounded cubes floating in a deep ultramarine space, clean studio lighting",
+      "motion": "Shapes float, rotate and orbit each other smoothly, gentle parallax camera drift"
+    },
+    {
+      "id": "noir-district",
+      "aspect": "3:4",
+      "image": "Two models in matte black technical puffer jackets with hoods up and black trousers, faces half in shadow, standing in a narrow rain-soaked East London alley at night, a single cobalt street lamp, wet cobblestones, brick walls, moody fashion campaign photograph, garments completely plain",
+      "motion": "Slow dolly in, rain falls through the cobalt light, the models shift pose subtly, fabric moves in the wind"
+    },
+    {
+      "id": "italia-svelata",
+      "aspect": "16:9",
+      "image": "Ancient Roman ruins with broken marble columns on a hillside at blue hour, cypress trees and a distant Italian hill town, soft fog filling the valley, documentary cinematography",
+      "motion": "Slow aerial drone glide forward over the ruins, fog drifts through the valley, light shifts gently"
+    },
+    {
+      "id": "hawks-archive",
+      "aspect": "16:9",
+      "style": "hand-drawn 2D animation illustration, flat textured paper look, limited palette of deep navy, electric ultramarine and warm cream, bold graphic shapes, educational animation still, no text, no letters, no labels, no watermark",
+      "image": "A hawk soaring high above an illustrated landscape of rolling hills, a winding river, forests and small stone castles seen from above, no map, no writing, no labels",
+      "motion": "The illustrated hawk glides across the map with slow wing beats, ink lines draw along the coastline, subtle paper texture, smooth 2D animation"
+    },
+    {
+      "id": "flowpilot-still-1",
+      "aspect": "16:9",
+      "image": "Close-up of a laptop screen showing an abstract workflow diagram of connected rounded nodes and arrows in blue and white on a dark interface, dark desk"
+    },
+    {
+      "id": "flowpilot-still-2",
+      "aspect": "16:9",
+      "image": "Smartphone lying on a dark desk showing a minimal blue app interface with toggles and progress rings, cobalt light"
+    },
+    {
+      "id": "brono-doud-still-1",
+      "aspect": "16:9",
+      "image": "Macro close-up of dark oud wood chips and a single drop of perfume oil on black stone, cobalt rim light"
+    },
+    {
+      "id": "brono-doud-still-2",
+      "aspect": "16:9",
+      "image": "Side profile view of a thick square glass perfume bottle on dark sand dunes at blue hour under moonlight, the bottle seen edge-on so only clear glass and the black cap are visible, luxury campaign"
+    },
+    {
+      "id": "noir-district-still-1",
+      "aspect": "16:9",
+      "image": "Close-up of chunky black sneakers stepping into a puddle on wet cobblestones at night, cobalt reflections, splash"
+    },
+    {
+      "id": "noir-district-still-2",
+      "aspect": "16:9",
+      "image": "Upright portrait of a model in a matte black puffer jacket with the hood up, standing under a brick railway arch at night, cobalt light from one side, rain in the air, fashion editorial, garment completely plain"
+    },
+    {
+      "id": "italia-svelata-still-1",
+      "aspect": "16:9",
+      "image": "Interior of an ancient stone chapel with faded frescoes, shafts of cool light through a small window, dust in the air"
+    },
+    {
+      "id": "italia-svelata-still-2",
+      "aspect": "16:9",
+      "image": "Narrow medieval Italian street at dawn, stone houses with closed wooden shutters, empty, cool blue light"
+    },
+    {
+      "id": "hawks-archive-still-1",
+      "aspect": "16:9",
+      "style": "hand-drawn 2D animation illustration, flat textured paper look, limited palette of deep navy, electric ultramarine and warm cream, bold graphic shapes, educational animation still, no text, no letters, no labels, no watermark",
+      "image": "A medieval castle on a sea cliff with a hawk circling above it"
+    },
+    {
+      "id": "hawks-archive-still-2",
+      "aspect": "16:9",
+      "style": "hand-drawn 2D animation illustration, flat textured paper look, limited palette of deep navy, electric ultramarine and warm cream, bold graphic shapes, educational animation still, no text, no letters, no labels, no watermark",
+      "image": "An old open book showing drawings of birds of prey and ink diagrams of wings"
+    },
+    {
+      "id": "social-cut-still-1",
+      "aspect": "16:9",
+      "image": "Woman speaking to camera in a modern office, talking-head video setup, soft key light, blue accents in the background"
+    },
+    {
+      "id": "social-cut-still-2",
+      "aspect": "16:9",
+      "image": "Smartphone on a small tripod recording a man speaking in a home studio, soft light, blue tones"
+    },
+    {
+      "id": "process-brief",
+      "aspect": "16:9",
+      "image": "Overhead view of a dark desk with an open blank notebook, a pen, printed product photos and colour swatches in navy and blue, planning a video brief"
+    },
+    {
+      "id": "process-storyboard",
+      "aspect": "16:9",
+      "image": "Overhead view of hand-drawn pencil storyboard sketches of film scenes on paper cards laid out on a dark table, cobalt light"
+    },
+    {
+      "id": "process-delivery",
+      "aspect": "16:9",
+      "image": "Laptop, smartphone and tablet on a dark desk each showing the same blue cinematic city frame in landscape, vertical and square formats"
+    },
+    {
+      "id": "blog-cost",
+      "aspect": "16:9",
+      "image": "Close-up of a cinema camera lens and a small stack of coins on a dark desk, shallow depth of field, cobalt light, editorial still life"
+    },
+    {
+      "id": "blog-ai-vs-traditional",
+      "aspect": "16:9",
+      "image": "Professional cinema camera on a tripod in a dark studio beside a large monitor glowing with a blue generated mountain landscape"
+    },
+    {
+      "id": "blog-commercials-smb",
+      "aspect": "16:9",
+      "image": "Small independent shop with handmade ceramics, the owner filming a product with a smartphone on a gimbal, blue evening light"
+    },
+    {
+      "id": "blog-short-formats",
+      "aspect": "16:9",
+      "image": "Three smartphones standing upright on a dark table showing vertical blue video frames, cobalt light"
+    },
+    {
+      "id": "blog-saas",
+      "aspect": "16:9",
+      "image": "Designer's monitor showing an animated user interface prototype with floating blue panels and cards, dark studio"
+    },
+    {
+      "id": "blog-repurpose",
+      "aspect": "16:9",
+      "image": "Monitor showing a video editing timeline cut into many short colourful clips, with a smartphone in a vertical stand beside it on the desk"
+    },
+    {
+      "id": "about-workspace",
+      "aspect": "16:9",
+      "image": "Minimal home studio desk at night with a monitor showing an editing timeline, a drawing tablet, a notebook and headphones, cobalt desk lamp, no people"
+    }
+  ]
+}

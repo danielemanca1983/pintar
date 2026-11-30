@@ -1,0 +1,52 @@
+{
+  "general": {
+    "label": "General",
+    "items": [
+      ["What is AI video production?", "<p>It is video made with the help of generative tools, alongside traditional editing and design. I use them to create footage, characters, environments, voiceovers and visual assets that would otherwise need a shoot or a much larger budget. Every project is still directed, edited and checked by a person, and that person is me.</p>"],
+      ["How does Pintar use AI?", "<p>I use AI tools to generate original footage, B-roll, fictional characters, environments, visual assets and voiceovers, and to speed up parts of the editing process. The creative decisions stay with me: the brief, the script, which takes are good enough, the edit, the sound and the final check. If a generated shot is not right, it does not go in the video.</p>"],
+      ["Is AI video suitable for my business?", "<p>Often, yes, especially for product films, social ads, explainers, motion graphics and editing support. It is not right for everything. If your video needs real people, a real location or an exact product detail, filming is usually the better choice, and I will tell you so. <a href=\"{{base}}blog/ai-video-production-vs-traditional/\">Read the honest comparison</a>.</p>"],
+      ["Do I need to be in London?", "<p>No. I am based in Leyton, and work remotely with clients across the UK and internationally. Briefs, reviews and delivery all happen online. If you are local and would rather meet to talk a project through, just ask.</p>"],
+      ["Can agencies work with Pintar?", "<p>Yes. I work with marketing and creative agencies as an outsourced or white-label editor and motion designer, fitting into your process and your client's brand guidelines.</p>"]
+    ]
+  },
+  "editing": {
+    "label": "Video editing",
+    "items": [
+      ["Which video formats do you edit?", "<p>Short-form and long-form: Instagram Reels, TikTok videos, YouTube Shorts, long-form YouTube videos, talking-head videos, split-screen videos, podcast clips, interviews, documentaries, educational videos, animated storytelling and social media ads.</p>"],
+      ["Can I supply my own footage?", "<p>Yes. Most editing projects start with your footage. A file-sharing link to the original files works best, because compressed copies from messaging apps lose quality. I can also add generated B-roll, graphics and animation where the footage needs support.</p>"],
+      ["Can you repurpose long videos into short clips?", "<p>Yes. I find the strongest self-contained moments, reframe them for vertical, add hooks, captions and branding, and export a version for each platform. <a href=\"{{base}}blog/repurpose-long-form-video/\">Here is how the process works</a>.</p>"],
+      ["Do you add captions and subtitles?", "<p>Yes. Captions and subtitles are part of the editing service, styled to suit your brand and placed inside each platform's safe zone. Every word is checked rather than left to automatic transcription.</p>"],
+      ["Which platforms do you edit for?", "<p>Instagram, TikTok, YouTube and YouTube Shorts, LinkedIn, websites and paid social ads. Each export is sized and formatted for where it will run, including vertical, square and landscape versions.</p>"]
+    ]
+  },
+  "commercials": {
+    "label": "AI video commercials",
+    "items": [
+      ["Can you make a commercial without filming?", "<p>Yes, in many cases. Commercials can be built from a brief, a script, product photos, brand assets or just an idea, using generated footage, characters and environments. Some productions are better served by a real shoot, and if that applies to yours I will say so.</p>"],
+      ["Can you create fictional AI characters?", "<p>Yes. I can create fictional presenters, models and characters, including lip-synchronised characters with AI voiceovers. Characters are designed not to resemble real people.</p>"],
+      ["Can you use my existing product photos?", "<p>Yes, and I recommend it. Your real product photography keeps the product accurate on screen. Clean, well-lit photos from several angles give the best results.</p>"],
+      ["Will you follow my brand guidelines?", "<p>Yes. Send your logo, colours, fonts and any guidelines and every frame will be built around them.</p>"],
+      ["Do you write scripts and storyboards?", "<p>Yes. Script development, storyboarding and creative direction are part of commercial production. You approve the script and storyboard before any production starts.</p>"]
+    ]
+  },
+  "motion": {
+    "label": "Motion graphics",
+    "items": [
+      ["Can you animate my logo?", "<p>Yes. Animated logos and brand animations are a core part of the motion graphics service, for intros, outros, social content and presentations.</p>"],
+      ["Can you create the visual assets as well?", "<p>Yes. I can animate assets you already have or design original assets from scratch, including icons, illustrations, backgrounds and interface elements.</p>"],
+      ["Do you make SaaS product demos?", "<p>Yes. SaaS product demonstrations, animated user interfaces, dashboard animations and feature launch clips are a large part of my motion work. See the <a href=\"{{base}}work/flowpilot/\">FlowPilot concept</a>.</p>"],
+      ["Can you animate my existing interface?", "<p>Yes. Screenshots, a demo account or design files give me what I need to animate your real interface, or I can redraw a simplified version that reads better at small sizes.</p>"]
+    ]
+  },
+  "pricing": {
+    "label": "Pricing and delivery",
+    "items": [
+      ["How much does a video cost?", "<p>Short-form videos start from £50 (up to 30 seconds), long-form videos from £100 and motion graphics from £200 (up to 60 seconds). These are starting prices. Final pricing depends on duration, footage and complexity, and complex commercials are quoted individually. <a href=\"{{base}}pricing/#estimate\">Get a non-binding estimate</a>.</p>"],
+      ["How quickly can you deliver?", "<p>Short-form videos can be delivered from 24 hours. Long-form videos and motion graphics from 48 hours. Delivery estimates include agreed revisions and depend on timely feedback. Production begins once the brief and necessary assets have been agreed.</p>"],
+      ["Are revisions included?", "<p>Yes. Revisions are included within the agreed project scope. We agree what that scope covers at the start, so you know exactly what to expect.</p>"],
+      ["What information do you need to start?", "<p>The goal of the video, the audience, the platforms, the length and formats, your deadline, any footage or assets you have, and a few references you like. The <a href=\"{{base}}contact/\">contact form</a> asks for all of it.</p>"],
+      ["Can I order several videos at once?", "<p>Yes. Multiple-video projects are quoted individually, based on how many videos you need, their length and how much material they share.</p>"],
+      ["Can you handle urgent projects?", "<p>Tell me your deadline when you get in touch. If I can meet it without compromising the work, I will confirm it in writing before we start. If I cannot, I will tell you straight away.</p>"]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+/* ==========================================================================
+   Pintar design tokens
+   Values refined against sample2.webp (navy #0C0E1F type, ultramarine
+   #0012AB services block, cool off-white toolkit panel).
+   ========================================================================== */
+
+:root {
+    /* Colour: surfaces */
+    --color-white: #FFFFFF;
+    --color-background: #FAFAFA;
+    --color-background-alt: #F1F2F9;
+
+    /* Colour: blues */
+    --color-primary: #0012AB;          /* electric ultramarine */
+    --color-primary-bright: #1642D6;   /* cobalt: links, lines, focus */
+    --color-primary-hover: #000D8C;
+    --color-accent-light: #4559F5;
+    --color-periwinkle: #8D9BFF;       /* accents on navy, 7.1:1 on --color-dark */
+
+    /* Colour: navy */
+    --color-dark: #0C0E1F;
+    --color-dark-surface: #17192B;
+
+    /* Colour: text */
+    --color-text: #0C0E1F;
+    --color-text-secondary: #555761;
+    --color-text-muted: #6B6C76;       /* darkened from #72737D for 4.5:1 on #FAFAFA */
+    --color-text-inverse: #FFFFFF;
+    --color-text-inverse-muted: rgba(255, 255, 255, 0.68);
+
+    /* Colour: lines */
+    --color-border: #DDDEE6;
+    --color-border-strong: #0C0E1F;
+    --color-border-inverse: rgba(255, 255, 255, 0.18);
+    --color-grid-light: rgba(12, 14, 31, 0.06);
+    --color-grid-dark: rgba(255, 255, 255, 0.08);
+
+    /* Colour: signal (genuine playback / recording indicators only) */
+    --color-recording: #E53935;
+
+    /* Type */
+    --font-display: "Anton", "Impact", "Arial Narrow", sans-serif;
+    --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+    --fs-hero: clamp(2.5rem, 11.2vw, 12.5rem);
+    --fs-display: clamp(3rem, 10vw, 11rem);
+    --fs-section: clamp(2.75rem, 7vw, 7.5rem);
+    --fs-h3: clamp(1.75rem, 3vw, 3rem);
+    --fs-h4: clamp(1.25rem, 1.6vw, 1.6rem);
+    --fs-lead: clamp(1.0625rem, 1.25vw, 1.3rem);
+    --fs-body: clamp(1rem, 1vw, 1.0625rem);
+    --fs-small: 0.875rem;
+    --fs-label: 0.6875rem;
+
+    /* Layout */
+    --container-max: 1680px;
+    --page-gutter: clamp(20px, 5vw, 80px);
+    --grid-gap: clamp(16px, 2vw, 32px);
+    --section-spacing: clamp(80px, 10vw, 160px);
+    --header-height: 72px;
+
+    /* Shape */
+    --radius-sm: 2px;
+    --radius-pill: 999px;
+    --radius-btn: 8px;      /* every button: .btn, chips, choices, video controls, stepper */
+
+    /* Motion */
+    --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+    --dur-fast: 180ms;
+    --dur-base: 320ms;
+    --dur-slow: 900ms;
+}
