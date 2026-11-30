@@ -55,7 +55,7 @@ SEO: one visible H1 per page (`.seo-heading`, Inter 600). Creative slogans are `
 
 ### Layout
 
-- **Button radius:** `--radius-btn: 8px` on every button (`.btn` and variants, filter chips, calculator choices, stepper, video controls, skip link). The hero showreel capsule keeps its pill shape and round icons stay round.
+- **Button and field radius:** `--radius-btn: 8px` on every button, and `--radius-field` (the same 8px) on every form field. Focused fields grow a solid `--focus-ring` (2px) border in the same colour as their resting border. Buttons: (`.btn` and variants, filter chips, calculator choices, stepper, video controls, skip link). The hero showreel capsule keeps its pill shape and round icons stay round.
 - `--container-max: 1680px`, `--page-gutter: clamp(20px, 5vw, 80px)`, `--grid-gap: clamp(16px, 2vw, 32px)`.
 - `.grid`: 4 columns, 8 from 720px, 12 from 1100px. Most sections use their own 12-column grids so compositions stay asymmetric.
 - `--section-spacing: clamp(80px, 10vw, 160px)`.

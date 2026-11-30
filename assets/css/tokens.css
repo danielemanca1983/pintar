@@ -64,6 +64,8 @@
     --radius-sm: 2px;
     --radius-pill: 999px;
     --radius-btn: 8px;      /* every button: .btn, chips, choices, video controls, stepper */
+    --radius-field: var(--radius-btn);   /* form fields match the buttons */
+    --focus-ring: 2px;      /* extra border width a focused field grows by */
 
     /* Motion */
     --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);

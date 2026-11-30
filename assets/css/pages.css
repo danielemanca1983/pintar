@@ -701,7 +701,7 @@
     min-height: 48px;
     padding: 10px 12px;
     border: 1px solid var(--color-primary-bright);    /* accent blue, brighter cobalt so it reads on navy */
-    border-radius: 0;
+    border-radius: var(--radius-field);
     background: var(--color-dark);
     color: var(--color-white);
     font: inherit;
@@ -710,15 +710,17 @@
                 box-shadow var(--dur-base) var(--ease-editorial);
 }
 .calculator select:hover, .calculator input[type="number"]:hover { border-color: var(--color-accent-light); }
+/* Focus: the border thickens in the same colour as the resting border */
 .calculator select:focus, .calculator input[type="number"]:focus {
     outline: none;
-    border-color: var(--color-periwinkle);
-    box-shadow: 0 0 0 4px rgba(141, 155, 255, 0.28);
+    border-color: var(--color-primary-bright);
+    box-shadow: 0 0 0 var(--focus-ring) var(--color-primary-bright);
 }
 .stepper { display: grid; grid-template-columns: 48px 1fr 48px; }
 .stepper button { border-radius: var(--radius-btn); min-height: 48px; border: 1px solid var(--color-border-inverse); color: var(--color-white); font-size: 1.25rem; }
 .stepper button:hover { background: var(--color-primary-bright); }
-.stepper input { text-align: center; border-left: 0 !important; border-right: 0 !important; -moz-appearance: textfield; }
+.stepper { gap: 6px; }
+.stepper input { text-align: center; -moz-appearance: textfield; }
 .stepper input::-webkit-outer-spin-button, .stepper input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
 .field-hint { font-size: 0.8125rem; color: var(--color-text-secondary); line-height: 1.5; }
 .on-dark .field-hint { color: var(--color-text-inverse-muted); }
@@ -784,7 +786,7 @@
     min-height: 48px;
     padding: 12px 14px;
     border: 1px solid var(--color-primary);           /* same accent blue as the buttons */
-    border-radius: 0;
+    border-radius: var(--radius-field);
     background: var(--color-white);
     color: var(--color-text);
     font: inherit;
@@ -799,9 +801,9 @@
 .search-field input:focus,
 .contact-form input:not([type="checkbox"]):not([type="radio"]):focus, .contact-form select:focus, .contact-form textarea:focus {
     outline: none;
-    border-color: var(--color-primary-bright);
+    border-color: var(--color-primary);
     background-color: #FBFCFF;
-    box-shadow: 0 0 0 4px rgba(0, 18, 171, 0.16);
+    box-shadow: 0 0 0 var(--focus-ring) var(--color-primary);  /* thicker border, same blue */
 }
 .blog-grid--index { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gap); row-gap: 48px; }
 .blog-grid--index .post-card { grid-column: 1 / -1; }
@@ -881,7 +883,7 @@
 .field-error { font-size: 0.8125rem; font-weight: 500; color: #B3261E; }
 .field-error:empty { display: none; }
 .is-invalid input, .is-invalid select, .is-invalid textarea { border-color: #B3261E !important; }
-.is-invalid input:focus, .is-invalid select:focus, .is-invalid textarea:focus { box-shadow: 0 0 0 4px rgba(179, 38, 30, 0.16) !important; }
+.is-invalid input:focus, .is-invalid select:focus, .is-invalid textarea:focus { box-shadow: 0 0 0 var(--focus-ring) #B3261E !important; }
 .field--consent { padding-top: 8px; }
 .consent { display: grid; grid-template-columns: 22px 1fr; gap: 12px; align-items: start; font-size: 0.9375rem; line-height: 1.5; cursor: pointer; }
 .consent input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--color-primary); }
