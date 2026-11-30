@@ -24,7 +24,8 @@ const idsOf = file => {
 
 let errors = 0, checked = 0;
 for (const page of pages) {
-  const html = fs.readFileSync(page, 'utf8');
+  // Script contents are code, not links (e.g. the 404 page's <base> snippet)
+  const html = fs.readFileSync(page, 'utf8').replace(/(<script[^>]*>)[\s\S]*?(<\/script>)/g, '$1$2');
   const dir = path.dirname(page);
   const refs = [...html.matchAll(/\s(?:href|src|data-src|data-image|data-video-modal|data-video-poster)="([^"]*)"/g)].map(m => m[1]);
   for (const ref of refs) {

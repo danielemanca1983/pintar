@@ -32,6 +32,7 @@ const projects = json('data/projects.json');
 const articles = json('data/articles.json');
 const faqs = json('data/faqs.json');
 const CLEAN_URLS = process.argv.includes('--clean-urls');
+const SITE = json('site.json');
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const words = html => html.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
@@ -217,7 +218,7 @@ function render(tpl, ctx, depth = 0) {
 
 function page(meta, main, outRel) {
   const depth = outRel.split('/').length - 1;
-  const base = (meta.absolute && CLEAN_URLS) ? '/' : '../'.repeat(depth);
+  const base = (meta.absolute && CLEAN_URLS) ? SITE.siteRoot : '../'.repeat(depth);
   const css = ['tokens', 'reset', 'typography', 'layout', 'components', 'sections', 'animations'].map(n => `assets/css/${n}.css`)
     .concat((meta.css || []).map(c => `assets/css/${c}`))
     .map(h => `<link rel="stylesheet" href="${base}${h}">`).join('\n    ');
@@ -227,6 +228,11 @@ function page(meta, main, outRel) {
     ...meta, base, css, js,
     title: esc(meta.title), description: esc(meta.description),
     bodyClass: meta.bodyClass || '',
+    // 404.html is shown at any missing URL, so on a server its relative links are anchored to the
+    // site root with <base>. Opened from the folder (file:) it keeps plain relative paths.
+    headExtra: (meta.absolute && !CLEAN_URLS)
+      ? `<script>if (location.protocol !== 'file:') document.write('<base href="${SITE.siteRoot}">');</script>`
+      : '',
     nav: meta.nav || '',
   };
   const shell = `<!doctype html>

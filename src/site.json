@@ -1,0 +1,4 @@
+{
+  "siteRoot": "/pintar/",
+  "_note": "Path the site is served from. /pintar/ for GitHub Pages (danielemanca1983.github.io/pintar/). Change to / on a custom domain. Used only by 404.html."
+}
