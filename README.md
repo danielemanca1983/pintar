@@ -15,6 +15,20 @@ You can also just double-click `index.html`. Every internal link points at the p
 
 For the live site, build with `node tools/build.mjs --clean-urls`. Links then become folder URLs (`/about/`) and `404.html` switches to root-absolute paths. Use this only on a host that serves `index.html` for folders, which every normal web host and WordPress does.
 
+## Live preview (GitHub Pages)
+
+- Repository: https://github.com/danielemanca1983/pintar
+- Site: https://danielemanca1983.github.io/pintar/
+
+GitHub Pages publishes the `main` branch from the repository root. To update the live site, rebuild and push:
+
+```bash
+node tools/build.mjs && node tools/check-links.mjs
+git add -A && git commit -m "Describe the change" && git push
+```
+
+GitHub rebuilds in about a minute. `.nojekyll` makes GitHub serve the files exactly as they are. `src/site.json` holds the path the site is served from (`/pintar/`). The 404 page uses it for root-relative links, because GitHub shows that page at any missing address. Change it to `/` on a custom domain and rebuild. Opening `404.html` directly from the folder shows it unstyled, which is expected.
+
 ## How the pages are built
 
 Pages are written once in `src/` and compiled to plain static HTML by `tools/build.mjs` (Node, no dependencies). The output files are complete HTML with no runtime templating, so the site works on any static host.

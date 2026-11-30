@@ -218,7 +218,9 @@ function render(tpl, ctx, depth = 0) {
 
 function page(meta, main, outRel) {
   const depth = outRel.split('/').length - 1;
-  const base = (meta.absolute && CLEAN_URLS) ? SITE.siteRoot : '../'.repeat(depth);
+  // 404.html is shown at any missing URL, so it uses root-relative links (siteRoot in src/site.json).
+  // Static paths rather than a <base> script, so the browser's preloader fetches the right files.
+  const base = meta.absolute ? SITE.siteRoot : '../'.repeat(depth);
   const css = ['tokens', 'reset', 'typography', 'layout', 'components', 'sections', 'animations'].map(n => `assets/css/${n}.css`)
     .concat((meta.css || []).map(c => `assets/css/${c}`))
     .map(h => `<link rel="stylesheet" href="${base}${h}">`).join('\n    ');
@@ -228,11 +230,7 @@ function page(meta, main, outRel) {
     ...meta, base, css, js,
     title: esc(meta.title), description: esc(meta.description),
     bodyClass: meta.bodyClass || '',
-    // 404.html is shown at any missing URL, so on a server its relative links are anchored to the
-    // site root with <base>. Opened from the folder (file:) it keeps plain relative paths.
-    headExtra: (meta.absolute && !CLEAN_URLS)
-      ? `<script>if (location.protocol !== 'file:') document.write('<base href="${SITE.siteRoot}">');</script>`
-      : '',
+    headExtra: '',
     nav: meta.nav || '',
   };
   const shell = `<!doctype html>

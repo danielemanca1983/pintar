@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const SITE_ROOT = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'site.json'), 'utf8')).siteRoot; // e.g. /pintar/
 const skip = new Set(['node_modules', 'src', 'tools', 'source-media', '.git']);
 const pages = [];
 (function walk(d) {
@@ -33,7 +34,7 @@ for (const page of pages) {
     checked++;
     const [p, hash] = ref.split('#');
     const clean = p.split('?')[0];
-    let target = clean === '' ? page : (clean.startsWith('/') ? path.join(ROOT, clean) : path.resolve(dir, clean));
+    let target = clean === '' ? page : (clean.startsWith(SITE_ROOT) ? path.join(ROOT, clean.slice(SITE_ROOT.length)) : clean.startsWith('/') ? path.join(ROOT, clean) : path.resolve(dir, clean));
     if (clean !== '' && (clean.endsWith('/') || (fs.existsSync(target) && fs.statSync(target).isDirectory()))) target = path.join(target, 'index.html');
     const rel = path.relative(ROOT, page);
     if (!fs.existsSync(target)) { console.log(`MISSING  ${rel} -> ${ref}`); errors++; continue; }
